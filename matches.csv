@@ -1,0 +1,46 @@
+match_id,stage,stage_order,tie,leg,kickoff_local_cet,kickoff_utc,home,away,home_goals,away_goals,extra_time,home_pens,away_pens,uefa_report,tie_winner,agg_home,agg_away
+2044472,Play-off,1,Brest v PSG,1,2025-02-11 18:45,2025-02-11T17:45:00Z,Brest,PSG,0,3,no,,,https://www.uefa.com/uefachampionsleague/match/2044472/,PSG,0,10
+2044474,Play-off,1,Man City v Real Madrid,1,2025-02-11 21:00,2025-02-11T20:00:00Z,Man City,Real Madrid,2,3,no,,,https://www.uefa.com/uefachampionsleague/match/2044474/,Real Madrid,3,6
+2044475,Play-off,1,Juventus v PSV,1,2025-02-11 21:00,2025-02-11T20:00:00Z,Juventus,PSV,2,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044475/,PSV,3,4
+2044478,Play-off,1,Dortmund v Sporting CP,1,2025-02-11 21:00,2025-02-11T20:00:00Z,Sporting CP,Dortmund,0,3,no,,,https://www.uefa.com/uefachampionsleague/match/2044478/,Dortmund,0,3
+2044473,Play-off,1,Atalanta v Club Brugge,1,2025-02-12 18:45,2025-02-12T17:45:00Z,Club Brugge,Atalanta,2,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044473/,Club Brugge,5,2
+2044479,Play-off,1,Benfica v Monaco,1,2025-02-12 21:00,2025-02-12T20:00:00Z,Monaco,Benfica,0,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044479/,Benfica,3,4
+2044477,Play-off,1,Bayern Munich v Celtic,1,2025-02-12 21:00,2025-02-12T20:00:00Z,Celtic,Bayern Munich,1,2,no,,,https://www.uefa.com/uefachampionsleague/match/2044477/,Bayern Munich,2,3
+2044476,Play-off,1,AC Milan v Feyenoord,1,2025-02-12 21:00,2025-02-12T20:00:00Z,Feyenoord,AC Milan,1,0,no,,,https://www.uefa.com/uefachampionsleague/match/2044476/,Feyenoord,2,1
+2044484,Play-off,1,AC Milan v Feyenoord,2,2025-02-18 18:45,2025-02-18T17:45:00Z,AC Milan,Feyenoord,1,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044484/,Feyenoord,1,2
+2044481,Play-off,1,Atalanta v Club Brugge,2,2025-02-18 21:00,2025-02-18T20:00:00Z,Atalanta,Club Brugge,1,3,no,,,https://www.uefa.com/uefachampionsleague/match/2044481/,Club Brugge,2,5
+2044487,Play-off,1,Benfica v Monaco,2,2025-02-18 21:00,2025-02-18T20:00:00Z,Benfica,Monaco,3,3,no,,,https://www.uefa.com/uefachampionsleague/match/2044487/,Benfica,4,3
+2044485,Play-off,1,Bayern Munich v Celtic,2,2025-02-18 21:00,2025-02-18T20:00:00Z,Bayern Munich,Celtic,1,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044485/,Bayern Munich,3,2
+2044486,Play-off,1,Dortmund v Sporting CP,2,2025-02-19 18:45,2025-02-19T17:45:00Z,Dortmund,Sporting CP,0,0,no,,,https://www.uefa.com/uefachampionsleague/match/2044486/,Dortmund,3,0
+2044480,Play-off,1,Brest v PSG,2,2025-02-19 21:00,2025-02-19T20:00:00Z,PSG,Brest,7,0,no,,,https://www.uefa.com/uefachampionsleague/match/2044480/,PSG,10,0
+2044482,Play-off,1,Man City v Real Madrid,2,2025-02-19 21:00,2025-02-19T20:00:00Z,Real Madrid,Man City,3,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044482/,Real Madrid,6,3
+2044483,Play-off,1,Juventus v PSV,2,2025-02-19 21:00,2025-02-19T20:00:00Z,PSV,Juventus,3,1,yes,,,https://www.uefa.com/uefachampionsleague/match/2044483/,PSV,4,3
+2044817,Round of 16,2,Aston Villa v Club Brugge,1,2025-03-04 18:45,2025-03-04T17:45:00Z,Club Brugge,Aston Villa,1,3,no,,,https://www.uefa.com/uefachampionsleague/match/2044817/,Aston Villa,1,6
+2044818,Round of 16,2,Atlético Madrid v Real Madrid,1,2025-03-04 21:00,2025-03-04T20:00:00Z,Real Madrid,Atlético Madrid,2,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044818/,Real Madrid,2,2
+2044819,Round of 16,2,Arsenal v PSV,1,2025-03-04 21:00,2025-03-04T20:00:00Z,PSV,Arsenal,1,7,no,,,https://www.uefa.com/uefachampionsleague/match/2044819/,Arsenal,3,9
+2044822,Round of 16,2,Dortmund v Lille,1,2025-03-04 21:00,2025-03-04T20:00:00Z,Dortmund,Lille,1,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044822/,Dortmund,3,2
+2044820,Round of 16,2,Feyenoord v Inter,1,2025-03-05 18:45,2025-03-05T17:45:00Z,Feyenoord,Inter,0,2,no,,,https://www.uefa.com/uefachampionsleague/match/2044820/,Inter,1,4
+2044816,Round of 16,2,Liverpool v PSG,1,2025-03-05 21:00,2025-03-05T20:00:00Z,PSG,Liverpool,0,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044816/,PSG,1,1
+2044823,Round of 16,2,Barcelona v Benfica,1,2025-03-05 21:00,2025-03-05T20:00:00Z,Benfica,Barcelona,0,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044823/,Barcelona,1,4
+2044821,Round of 16,2,Bayern Munich v Leverkusen,1,2025-03-05 21:00,2025-03-05T20:00:00Z,Bayern Munich,Leverkusen,3,0,no,,,https://www.uefa.com/uefachampionsleague/match/2044821/,Bayern Munich,5,0
+2044783,Round of 16,2,Barcelona v Benfica,2,2025-03-11 18:45,2025-03-11T17:45:00Z,Barcelona,Benfica,3,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044783/,Barcelona,4,1
+2044776,Round of 16,2,Liverpool v PSG,2,2025-03-11 21:00,2025-03-11T20:00:00Z,Liverpool,PSG,0,1,yes,1,4,https://www.uefa.com/uefachampionsleague/match/2044776/,PSG,1,1
+2044781,Round of 16,2,Bayern Munich v Leverkusen,2,2025-03-11 21:00,2025-03-11T20:00:00Z,Leverkusen,Bayern Munich,0,2,no,,,https://www.uefa.com/uefachampionsleague/match/2044781/,Bayern Munich,0,5
+2044780,Round of 16,2,Feyenoord v Inter,2,2025-03-11 21:00,2025-03-11T20:00:00Z,Inter,Feyenoord,2,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044780/,Inter,4,1
+2044782,Round of 16,2,Dortmund v Lille,2,2025-03-12 18:45,2025-03-12T17:45:00Z,Lille,Dortmund,1,2,no,,,https://www.uefa.com/uefachampionsleague/match/2044782/,Dortmund,2,3
+2044777,Round of 16,2,Aston Villa v Club Brugge,2,2025-03-12 21:00,2025-03-12T20:00:00Z,Aston Villa,Club Brugge,3,0,no,,,https://www.uefa.com/uefachampionsleague/match/2044777/,Aston Villa,6,1
+2044778,Round of 16,2,Atlético Madrid v Real Madrid,2,2025-03-12 21:00,2025-03-12T20:00:00Z,Atlético Madrid,Real Madrid,1,0,yes,2,4,https://www.uefa.com/uefachampionsleague/match/2044778/,Real Madrid,2,2
+2044779,Round of 16,2,Arsenal v PSV,2,2025-03-12 21:00,2025-03-12T20:00:00Z,Arsenal,PSV,2,2,no,,,https://www.uefa.com/uefachampionsleague/match/2044779/,Arsenal,9,3
+2044849,Quarter-final,3,Arsenal v Real Madrid,1,2025-04-08 21:00,2025-04-08T19:00:00Z,Arsenal,Real Madrid,3,0,no,,,https://www.uefa.com/uefachampionsleague/match/2044849/,Arsenal,5,1
+2044852,Quarter-final,3,Bayern Munich v Inter,1,2025-04-08 21:00,2025-04-08T19:00:00Z,Bayern Munich,Inter,1,2,no,,,https://www.uefa.com/uefachampionsleague/match/2044852/,Inter,3,4
+2044848,Quarter-final,3,Aston Villa v PSG,1,2025-04-09 21:00,2025-04-09T19:00:00Z,PSG,Aston Villa,3,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044848/,PSG,5,4
+2044851,Quarter-final,3,Barcelona v Dortmund,1,2025-04-09 21:00,2025-04-09T19:00:00Z,Barcelona,Dortmund,4,0,no,,,https://www.uefa.com/uefachampionsleague/match/2044851/,Barcelona,5,3
+2044854,Quarter-final,3,Aston Villa v PSG,2,2025-04-15 21:00,2025-04-15T19:00:00Z,Aston Villa,PSG,3,2,no,,,https://www.uefa.com/uefachampionsleague/match/2044854/,PSG,4,5
+2044853,Quarter-final,3,Barcelona v Dortmund,2,2025-04-15 21:00,2025-04-15T19:00:00Z,Dortmund,Barcelona,3,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044853/,Barcelona,3,5
+2044855,Quarter-final,3,Arsenal v Real Madrid,2,2025-04-16 21:00,2025-04-16T19:00:00Z,Real Madrid,Arsenal,1,2,no,,,https://www.uefa.com/uefachampionsleague/match/2044855/,Arsenal,1,5
+2044850,Quarter-final,3,Bayern Munich v Inter,2,2025-04-16 21:00,2025-04-16T19:00:00Z,Inter,Bayern Munich,2,2,no,,,https://www.uefa.com/uefachampionsleague/match/2044850/,Inter,4,3
+2044857,Semi-final,4,Arsenal v PSG,1,2025-04-29 21:00,2025-04-29T19:00:00Z,Arsenal,PSG,0,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044857/,PSG,1,3
+2044856,Semi-final,4,Barcelona v Inter,1,2025-04-30 21:00,2025-04-30T19:00:00Z,Barcelona,Inter,3,3,no,,,https://www.uefa.com/uefachampionsleague/match/2044856/,Inter,6,7
+2044859,Semi-final,4,Barcelona v Inter,2,2025-05-06 21:00,2025-05-06T19:00:00Z,Inter,Barcelona,4,3,yes,,,https://www.uefa.com/uefachampionsleague/match/2044859/,Inter,7,6
+2044858,Semi-final,4,Arsenal v PSG,2,2025-05-07 21:00,2025-05-07T19:00:00Z,PSG,Arsenal,2,1,no,,,https://www.uefa.com/uefachampionsleague/match/2044858/,PSG,3,1
+2044466,Final,5,Inter v PSG,1,2025-05-31 21:00,2025-05-31T19:00:00Z,PSG,Inter,5,0,no,,,https://www.uefa.com/uefachampionsleague/match/2044466/,PSG,5,0

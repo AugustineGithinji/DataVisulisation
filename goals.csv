@@ -1,0 +1,149 @@
+match_id,stage,leg,kickoff_utc,team,opponent,scorer,minute,minute_base,minute_added,penalty,own_goal,team_score_after,opponent_score_after
+2044472,Play-off,1,2025-02-11T17:45:00Z,PSG,Brest,Vitinha,21,21,0,yes,no,1,0
+2044472,Play-off,1,2025-02-11T17:45:00Z,PSG,Brest,Dembélé,45,45,0,no,no,2,0
+2044472,Play-off,1,2025-02-11T17:45:00Z,PSG,Brest,Dembélé,66,66,0,no,no,3,0
+2044474,Play-off,1,2025-02-11T20:00:00Z,Man City,Real Madrid,Haaland,19,19,0,no,no,1,0
+2044475,Play-off,1,2025-02-11T20:00:00Z,Juventus,PSV,McKennie,34,34,0,no,no,1,0
+2044475,Play-off,1,2025-02-11T20:00:00Z,PSV,Juventus,Perišić,56,56,0,no,no,1,1
+2044474,Play-off,1,2025-02-11T20:00:00Z,Real Madrid,Man City,Mbappé,60,60,0,no,no,1,1
+2044478,Play-off,1,2025-02-11T20:00:00Z,Dortmund,Sporting CP,Guirassy,60,60,0,no,no,1,0
+2044478,Play-off,1,2025-02-11T20:00:00Z,Dortmund,Sporting CP,Groß,68,68,0,no,no,2,0
+2044474,Play-off,1,2025-02-11T20:00:00Z,Man City,Real Madrid,Haaland,80,80,0,yes,no,2,1
+2044475,Play-off,1,2025-02-11T20:00:00Z,Juventus,PSV,Mbangula,82,82,0,no,no,2,1
+2044478,Play-off,1,2025-02-11T20:00:00Z,Dortmund,Sporting CP,Adeyemi,82,82,0,no,no,3,0
+2044474,Play-off,1,2025-02-11T20:00:00Z,Real Madrid,Man City,Brahim,86,86,0,no,no,2,2
+2044474,Play-off,1,2025-02-11T20:00:00Z,Real Madrid,Man City,Bellingham,90+2,90,2,no,no,3,2
+2044473,Play-off,1,2025-02-12T17:45:00Z,Club Brugge,Atalanta,Jutglà,15,15,0,no,no,1,0
+2044473,Play-off,1,2025-02-12T17:45:00Z,Atalanta,Club Brugge,Pašalić,41,41,0,no,no,1,1
+2044473,Play-off,1,2025-02-12T17:45:00Z,Club Brugge,Atalanta,Nilsson,90+4,90,4,yes,no,2,1
+2044476,Play-off,1,2025-02-12T20:00:00Z,Feyenoord,AC Milan,Paixão,3,3,0,no,no,1,0
+2044477,Play-off,1,2025-02-12T20:00:00Z,Bayern Munich,Celtic,Olise,45,45,0,no,no,1,0
+2044479,Play-off,1,2025-02-12T20:00:00Z,Benfica,Monaco,Pavlidis,48,48,0,no,no,1,0
+2044477,Play-off,1,2025-02-12T20:00:00Z,Bayern Munich,Celtic,Kane,49,49,0,no,no,2,0
+2044477,Play-off,1,2025-02-12T20:00:00Z,Celtic,Bayern Munich,Maeda,79,79,0,no,no,1,2
+2044484,Play-off,2,2025-02-18T17:45:00Z,AC Milan,Feyenoord,Giménez,1,1,0,no,no,1,0
+2044484,Play-off,2,2025-02-18T17:45:00Z,Feyenoord,AC Milan,Carranza,73,73,0,no,no,1,1
+2044481,Play-off,2,2025-02-18T20:00:00Z,Club Brugge,Atalanta,Talbi,3,3,0,no,no,1,0
+2044487,Play-off,2,2025-02-18T20:00:00Z,Benfica,Monaco,Aktürkoğlu,22,22,0,no,no,1,0
+2044481,Play-off,2,2025-02-18T20:00:00Z,Club Brugge,Atalanta,Talbi,27,27,0,no,no,2,0
+2044487,Play-off,2,2025-02-18T20:00:00Z,Monaco,Benfica,Minamino,32,32,0,no,no,1,1
+2044481,Play-off,2,2025-02-18T20:00:00Z,Club Brugge,Atalanta,Jutglà,45+3,45,3,no,no,3,0
+2044481,Play-off,2,2025-02-18T20:00:00Z,Atalanta,Club Brugge,Lookman,46,46,0,no,no,1,3
+2044487,Play-off,2,2025-02-18T20:00:00Z,Monaco,Benfica,Ben Seghir,51,51,0,no,no,2,1
+2044485,Play-off,2,2025-02-18T20:00:00Z,Celtic,Bayern Munich,Kühn,63,63,0,no,no,1,0
+2044487,Play-off,2,2025-02-18T20:00:00Z,Benfica,Monaco,Pavlidis,76,76,0,yes,no,2,2
+2044487,Play-off,2,2025-02-18T20:00:00Z,Monaco,Benfica,Ilenikhena,81,81,0,no,no,3,2
+2044487,Play-off,2,2025-02-18T20:00:00Z,Benfica,Monaco,Kökçü,84,84,0,no,no,3,3
+2044485,Play-off,2,2025-02-18T20:00:00Z,Bayern Munich,Celtic,Davies,90+4,90,4,no,no,1,1
+2044482,Play-off,2,2025-02-19T20:00:00Z,Real Madrid,Man City,Mbappé,4,4,0,no,no,1,0
+2044480,Play-off,2,2025-02-19T20:00:00Z,PSG,Brest,Barcola,20,20,0,no,no,1,0
+2044482,Play-off,2,2025-02-19T20:00:00Z,Real Madrid,Man City,Mbappé,33,33,0,no,no,2,0
+2044480,Play-off,2,2025-02-19T20:00:00Z,PSG,Brest,Kvaratskhelia,39,39,0,no,no,2,0
+2044483,Play-off,2,2025-02-19T20:00:00Z,PSV,Juventus,Perišić,53,53,0,no,no,1,0
+2044480,Play-off,2,2025-02-19T20:00:00Z,PSG,Brest,Vitinha,59,59,0,no,no,3,0
+2044482,Play-off,2,2025-02-19T20:00:00Z,Real Madrid,Man City,Mbappé,61,61,0,no,no,3,0
+2044483,Play-off,2,2025-02-19T20:00:00Z,Juventus,PSV,Weah,63,63,0,no,no,1,1
+2044480,Play-off,2,2025-02-19T20:00:00Z,PSG,Brest,Doué,64,64,0,no,no,4,0
+2044480,Play-off,2,2025-02-19T20:00:00Z,PSG,Brest,Mendes,69,69,0,no,no,5,0
+2044483,Play-off,2,2025-02-19T20:00:00Z,PSV,Juventus,Saibari,74,74,0,no,no,2,1
+2044480,Play-off,2,2025-02-19T20:00:00Z,PSG,Brest,Ramos,76,76,0,no,no,6,0
+2044480,Play-off,2,2025-02-19T20:00:00Z,PSG,Brest,Mayulu,86,86,0,no,no,7,0
+2044482,Play-off,2,2025-02-19T20:00:00Z,Man City,Real Madrid,González,90+2,90,2,no,no,1,3
+2044483,Play-off,2,2025-02-19T20:00:00Z,PSV,Juventus,Flamingo,98,98,0,no,no,3,1
+2044817,Round of 16,1,2025-03-04T17:45:00Z,Aston Villa,Club Brugge,Bailey,3,3,0,no,no,1,0
+2044817,Round of 16,1,2025-03-04T17:45:00Z,Club Brugge,Aston Villa,De Cuyper,12,12,0,no,no,1,1
+2044817,Round of 16,1,2025-03-04T17:45:00Z,Aston Villa,Club Brugge,Mechele,82,82,0,no,yes,2,1
+2044817,Round of 16,1,2025-03-04T17:45:00Z,Aston Villa,Club Brugge,Asensio,88,88,0,yes,no,3,1
+2044818,Round of 16,1,2025-03-04T20:00:00Z,Real Madrid,Atlético Madrid,Rodrygo,4,4,0,no,no,1,0
+2044819,Round of 16,1,2025-03-04T20:00:00Z,Arsenal,PSV,Timber,18,18,0,no,no,1,0
+2044819,Round of 16,1,2025-03-04T20:00:00Z,Arsenal,PSV,Nwaneri,21,21,0,no,no,2,0
+2044822,Round of 16,1,2025-03-04T20:00:00Z,Dortmund,Lille,Adeyemi,22,22,0,no,no,1,0
+2044819,Round of 16,1,2025-03-04T20:00:00Z,Arsenal,PSV,Merino,31,31,0,no,no,3,0
+2044818,Round of 16,1,2025-03-04T20:00:00Z,Atlético Madrid,Real Madrid,Alvarez,32,32,0,no,no,1,1
+2044819,Round of 16,1,2025-03-04T20:00:00Z,PSV,Arsenal,Lang,43,43,0,yes,no,1,3
+2044819,Round of 16,1,2025-03-04T20:00:00Z,Arsenal,PSV,Ødegaard,47,47,0,no,no,4,1
+2044819,Round of 16,1,2025-03-04T20:00:00Z,Arsenal,PSV,Trossard,48,48,0,no,no,5,1
+2044818,Round of 16,1,2025-03-04T20:00:00Z,Real Madrid,Atlético Madrid,Brahim,55,55,0,no,no,2,1
+2044822,Round of 16,1,2025-03-04T20:00:00Z,Lille,Dortmund,Haraldsson,68,68,0,no,no,1,1
+2044819,Round of 16,1,2025-03-04T20:00:00Z,Arsenal,PSV,Ødegaard,73,73,0,no,no,6,1
+2044819,Round of 16,1,2025-03-04T20:00:00Z,Arsenal,PSV,Calafiori,85,85,0,no,no,7,1
+2044820,Round of 16,1,2025-03-05T17:45:00Z,Inter,Feyenoord,Thuram,38,38,0,no,no,1,0
+2044820,Round of 16,1,2025-03-05T17:45:00Z,Inter,Feyenoord,L. Martínez,50,50,0,no,no,2,0
+2044821,Round of 16,1,2025-03-05T20:00:00Z,Bayern Munich,Leverkusen,Kane,9,9,0,no,no,1,0
+2044821,Round of 16,1,2025-03-05T20:00:00Z,Bayern Munich,Leverkusen,Musiala,54,54,0,no,no,2,0
+2044823,Round of 16,1,2025-03-05T20:00:00Z,Barcelona,Benfica,Raphinha,61,61,0,no,no,1,0
+2044821,Round of 16,1,2025-03-05T20:00:00Z,Bayern Munich,Leverkusen,Kane,75,75,0,yes,no,3,0
+2044816,Round of 16,1,2025-03-05T20:00:00Z,Liverpool,PSG,Elliott,87,87,0,no,no,1,0
+2044783,Round of 16,2,2025-03-11T17:45:00Z,Barcelona,Benfica,Raphinha,11,11,0,no,no,1,0
+2044783,Round of 16,2,2025-03-11T17:45:00Z,Benfica,Barcelona,Otamendi,13,13,0,no,no,1,1
+2044783,Round of 16,2,2025-03-11T17:45:00Z,Barcelona,Benfica,Yamal,27,27,0,no,no,2,1
+2044783,Round of 16,2,2025-03-11T17:45:00Z,Barcelona,Benfica,Raphinha,42,42,0,no,no,3,1
+2044780,Round of 16,2,2025-03-11T20:00:00Z,Inter,Feyenoord,Thuram,8,8,0,no,no,1,0
+2044776,Round of 16,2,2025-03-11T20:00:00Z,PSG,Liverpool,Dembélé,12,12,0,no,no,1,0
+2044780,Round of 16,2,2025-03-11T20:00:00Z,Feyenoord,Inter,Moder,42,42,0,yes,no,1,1
+2044780,Round of 16,2,2025-03-11T20:00:00Z,Inter,Feyenoord,Çalhanoğlu,51,51,0,yes,no,2,1
+2044781,Round of 16,2,2025-03-11T20:00:00Z,Bayern Munich,Leverkusen,Kane,52,52,0,no,no,1,0
+2044781,Round of 16,2,2025-03-11T20:00:00Z,Bayern Munich,Leverkusen,Davies,71,71,0,no,no,2,0
+2044782,Round of 16,2,2025-03-12T17:45:00Z,Lille,Dortmund,David,5,5,0,no,no,1,0
+2044782,Round of 16,2,2025-03-12T17:45:00Z,Dortmund,Lille,Can,54,54,0,yes,no,1,1
+2044782,Round of 16,2,2025-03-12T17:45:00Z,Dortmund,Lille,Beier,65,65,0,no,no,2,1
+2044778,Round of 16,2,2025-03-12T20:00:00Z,Atlético Madrid,Real Madrid,Gallagher,1,1,0,no,no,1,0
+2044779,Round of 16,2,2025-03-12T20:00:00Z,Arsenal,PSV,Zinchenko,6,6,0,no,no,1,0
+2044779,Round of 16,2,2025-03-12T20:00:00Z,PSV,Arsenal,Perišić,18,18,0,no,no,1,1
+2044779,Round of 16,2,2025-03-12T20:00:00Z,Arsenal,PSV,Rice,37,37,0,no,no,2,1
+2044777,Round of 16,2,2025-03-12T20:00:00Z,Aston Villa,Club Brugge,Asensio,50,50,0,no,no,1,0
+2044777,Round of 16,2,2025-03-12T20:00:00Z,Aston Villa,Club Brugge,Maatsen,57,57,0,no,no,2,0
+2044777,Round of 16,2,2025-03-12T20:00:00Z,Aston Villa,Club Brugge,Asensio,61,61,0,no,no,3,0
+2044779,Round of 16,2,2025-03-12T20:00:00Z,PSV,Arsenal,Driouech,70,70,0,no,no,2,2
+2044852,Quarter-final,1,2025-04-08T19:00:00Z,Inter,Bayern Munich,L. Martínez,38,38,0,no,no,1,0
+2044849,Quarter-final,1,2025-04-08T19:00:00Z,Arsenal,Real Madrid,Rice,58,58,0,no,no,1,0
+2044849,Quarter-final,1,2025-04-08T19:00:00Z,Arsenal,Real Madrid,Rice,70,70,0,no,no,2,0
+2044849,Quarter-final,1,2025-04-08T19:00:00Z,Arsenal,Real Madrid,Merino,75,75,0,no,no,3,0
+2044852,Quarter-final,1,2025-04-08T19:00:00Z,Bayern Munich,Inter,Müller,85,85,0,no,no,1,1
+2044852,Quarter-final,1,2025-04-08T19:00:00Z,Inter,Bayern Munich,Frattesi,88,88,0,no,no,2,1
+2044851,Quarter-final,1,2025-04-09T19:00:00Z,Barcelona,Dortmund,Raphinha,25,25,0,no,no,1,0
+2044848,Quarter-final,1,2025-04-09T19:00:00Z,Aston Villa,PSG,Rogers,35,35,0,no,no,1,0
+2044848,Quarter-final,1,2025-04-09T19:00:00Z,PSG,Aston Villa,Doué,39,39,0,no,no,1,1
+2044851,Quarter-final,1,2025-04-09T19:00:00Z,Barcelona,Dortmund,Lewandowski,48,48,0,no,no,2,0
+2044848,Quarter-final,1,2025-04-09T19:00:00Z,PSG,Aston Villa,Kvaratskhelia,49,49,0,no,no,2,1
+2044851,Quarter-final,1,2025-04-09T19:00:00Z,Barcelona,Dortmund,Lewandowski,66,66,0,no,no,3,0
+2044851,Quarter-final,1,2025-04-09T19:00:00Z,Barcelona,Dortmund,Yamal,77,77,0,no,no,4,0
+2044848,Quarter-final,1,2025-04-09T19:00:00Z,PSG,Aston Villa,Mendes,90+2,90,2,no,no,3,1
+2044854,Quarter-final,2,2025-04-15T19:00:00Z,PSG,Aston Villa,Hakimi,11,11,0,no,no,1,0
+2044853,Quarter-final,2,2025-04-15T19:00:00Z,Dortmund,Barcelona,Guirassy,11,11,0,yes,no,1,0
+2044854,Quarter-final,2,2025-04-15T19:00:00Z,PSG,Aston Villa,Mendes,27,27,0,no,no,2,0
+2044854,Quarter-final,2,2025-04-15T19:00:00Z,Aston Villa,PSG,Tielemans,34,34,0,no,no,1,2
+2044853,Quarter-final,2,2025-04-15T19:00:00Z,Dortmund,Barcelona,Guirassy,49,49,0,no,no,2,0
+2044853,Quarter-final,2,2025-04-15T19:00:00Z,Barcelona,Dortmund,Bensebaini,54,54,0,no,yes,1,2
+2044854,Quarter-final,2,2025-04-15T19:00:00Z,Aston Villa,PSG,McGinn,55,55,0,no,no,2,2
+2044854,Quarter-final,2,2025-04-15T19:00:00Z,Aston Villa,PSG,Konsa,57,57,0,no,no,3,2
+2044853,Quarter-final,2,2025-04-15T19:00:00Z,Dortmund,Barcelona,Guirassy,76,76,0,no,no,3,1
+2044850,Quarter-final,2,2025-04-16T19:00:00Z,Bayern Munich,Inter,Kane,52,52,0,no,no,1,0
+2044850,Quarter-final,2,2025-04-16T19:00:00Z,Inter,Bayern Munich,L. Martínez,58,58,0,no,no,1,1
+2044850,Quarter-final,2,2025-04-16T19:00:00Z,Inter,Bayern Munich,Pavard,61,61,0,no,no,2,1
+2044855,Quarter-final,2,2025-04-16T19:00:00Z,Arsenal,Real Madrid,Saka,65,65,0,no,no,1,0
+2044855,Quarter-final,2,2025-04-16T19:00:00Z,Real Madrid,Arsenal,Vinícius,67,67,0,no,no,1,1
+2044850,Quarter-final,2,2025-04-16T19:00:00Z,Bayern Munich,Inter,Dier,76,76,0,no,no,2,2
+2044855,Quarter-final,2,2025-04-16T19:00:00Z,Arsenal,Real Madrid,Martinelli,90+3,90,3,no,no,2,1
+2044857,Semi-final,1,2025-04-29T19:00:00Z,PSG,Arsenal,Dembélé,4,4,0,no,no,1,0
+2044856,Semi-final,1,2025-04-30T19:00:00Z,Inter,Barcelona,Thuram,1,1,0,no,no,1,0
+2044856,Semi-final,1,2025-04-30T19:00:00Z,Inter,Barcelona,Dumfries,21,21,0,no,no,2,0
+2044856,Semi-final,1,2025-04-30T19:00:00Z,Barcelona,Inter,Yamal,24,24,0,no,no,1,2
+2044856,Semi-final,1,2025-04-30T19:00:00Z,Barcelona,Inter,Torres,38,38,0,no,no,2,2
+2044856,Semi-final,1,2025-04-30T19:00:00Z,Inter,Barcelona,Dumfries,64,64,0,no,no,3,2
+2044856,Semi-final,1,2025-04-30T19:00:00Z,Barcelona,Inter,Sommer,65,65,0,no,yes,3,3
+2044859,Semi-final,2,2025-05-06T19:00:00Z,Inter,Barcelona,L. Martínez,21,21,0,no,no,1,0
+2044859,Semi-final,2,2025-05-06T19:00:00Z,Inter,Barcelona,Çalhanoğlu,45+1,45,1,yes,no,2,0
+2044859,Semi-final,2,2025-05-06T19:00:00Z,Barcelona,Inter,García,54,54,0,no,no,1,2
+2044859,Semi-final,2,2025-05-06T19:00:00Z,Barcelona,Inter,Olmo,60,60,0,no,no,2,2
+2044859,Semi-final,2,2025-05-06T19:00:00Z,Barcelona,Inter,Raphinha,87,87,0,no,no,3,2
+2044859,Semi-final,2,2025-05-06T19:00:00Z,Inter,Barcelona,Acerbi,90+3,90,3,no,no,3,3
+2044859,Semi-final,2,2025-05-06T19:00:00Z,Inter,Barcelona,Frattesi,99,99,0,no,no,4,3
+2044858,Semi-final,2,2025-05-07T19:00:00Z,PSG,Arsenal,Fabián,27,27,0,no,no,1,0
+2044858,Semi-final,2,2025-05-07T19:00:00Z,PSG,Arsenal,Hakimi,72,72,0,no,no,2,0
+2044858,Semi-final,2,2025-05-07T19:00:00Z,Arsenal,PSG,Saka,76,76,0,no,no,1,2
+2044466,Final,1,2025-05-31T19:00:00Z,PSG,Inter,Hakimi,12,12,0,no,no,1,0
+2044466,Final,1,2025-05-31T19:00:00Z,PSG,Inter,Doué,20,20,0,no,no,2,0
+2044466,Final,1,2025-05-31T19:00:00Z,PSG,Inter,Doué,63,63,0,no,no,3,0
+2044466,Final,1,2025-05-31T19:00:00Z,PSG,Inter,Kvaratskhelia,73,73,0,no,no,4,0
+2044466,Final,1,2025-05-31T19:00:00Z,PSG,Inter,Mayulu,86,86,0,no,no,5,0
