@@ -1,0 +1,149 @@
+match_id,stage,leg,team,opponent,scorer,minute,penalty,own_goal,team_score_after,opponent_score_after,est_minutes_from_kickoff,snapped_minutes_from_kickoff,win_ucl_before,win_ucl_after,change,quality
+2044472,Play-off,1,PSG,Brest,Vitinha,21,yes,no,1,0,22,19,0.04,0.04,0.0,thin
+2044472,Play-off,1,PSG,Brest,Dembélé,45,no,no,2,0,46,43,0.04,0.04,0.0,thin
+2044472,Play-off,1,PSG,Brest,Dembélé,66,no,no,3,0,84,81,0.045,0.045,0.0,thin
+2044474,Play-off,1,Man City,Real Madrid,Haaland,19,no,no,1,0,20,21,0.07,0.135,0.065,thin
+2044475,Play-off,1,Juventus,PSV,McKennie,34,no,no,1,0,35,32,0.01,0.01,0.0,thin
+2044475,Play-off,1,PSV,Juventus,Perišić,56,no,no,1,1,74,74,,,,no data
+2044474,Play-off,1,Real Madrid,Man City,Mbappé,60,no,no,1,1,78,78,0.105,0.16,0.055,thin
+2044478,Play-off,1,Dortmund,Sporting CP,Guirassy,60,no,no,1,0,78,75,,0.015,,thin
+2044478,Play-off,1,Dortmund,Sporting CP,Groß,68,no,no,2,0,86,91,0.015,0.015,0.0,thin
+2044474,Play-off,1,Man City,Real Madrid,Haaland,80,yes,no,2,1,98,99,0.1,0.1,0.0,thin
+2044475,Play-off,1,Juventus,PSV,Mbangula,82,no,no,2,1,100,101,0.01,0.015,0.005,thin
+2044478,Play-off,1,Dortmund,Sporting CP,Adeyemi,82,no,no,3,0,100,97,0.015,0.015,0.0,thin
+2044474,Play-off,1,Real Madrid,Man City,Brahim,86,no,no,2,2,104,101,0.155,0.155,0.0,thin
+2044474,Play-off,1,Real Madrid,Man City,Bellingham,90+2,no,no,3,2,110,113,0.155,0.16,0.005,thin
+2044473,Play-off,1,Club Brugge,Atalanta,Jutglà,15,no,no,1,0,16,16,,,,thin
+2044473,Play-off,1,Atalanta,Club Brugge,Pašalić,41,no,no,1,1,42,39,0.045,0.045,0.0,thin
+2044473,Play-off,1,Club Brugge,Atalanta,Nilsson,90+4,yes,no,2,1,112,109,0.005,0.005,0.0,thin
+2044476,Play-off,1,Feyenoord,AC Milan,Paixão,3,no,no,1,0,4,4,,,,thin
+2044477,Play-off,1,Bayern Munich,Celtic,Olise,45,no,no,1,0,46,45,0.17,0.16,-0.01,thin
+2044479,Play-off,1,Benfica,Monaco,Pavlidis,48,no,no,1,0,66,66,,,,no data
+2044477,Play-off,1,Bayern Munich,Celtic,Kane,49,no,no,2,0,67,64,0.155,0.155,0.0,thin
+2044477,Play-off,1,Celtic,Bayern Munich,Maeda,79,no,no,1,2,97,97,,,,no data
+2044484,Play-off,2,AC Milan,Feyenoord,Giménez,1,no,no,1,0,2,2,,,,thin
+2044484,Play-off,2,Feyenoord,AC Milan,Carranza,73,no,no,1,1,91,91,,,,no data
+2044481,Play-off,2,Club Brugge,Atalanta,Talbi,3,no,no,1,0,4,4,,,,thin
+2044487,Play-off,2,Benfica,Monaco,Aktürkoğlu,22,no,no,1,0,23,23,,,,thin
+2044481,Play-off,2,Club Brugge,Atalanta,Talbi,27,no,no,2,0,28,31,,0.005,,thin
+2044487,Play-off,2,Monaco,Benfica,Minamino,32,no,no,1,1,33,33,,,,thin
+2044481,Play-off,2,Club Brugge,Atalanta,Jutglà,45+3,no,no,3,0,49,46,0.005,0.005,0.0,thin
+2044481,Play-off,2,Atalanta,Club Brugge,Lookman,46,no,no,1,3,64,61,0.005,0.005,0.0,thin
+2044487,Play-off,2,Monaco,Benfica,Ben Seghir,51,no,no,2,1,69,69,,,,thin
+2044485,Play-off,2,Celtic,Bayern Munich,Kühn,63,no,no,1,0,81,85,,0.005,,thin
+2044487,Play-off,2,Benfica,Monaco,Pavlidis,76,yes,no,2,2,94,91,0.005,0.005,0.0,thin
+2044487,Play-off,2,Monaco,Benfica,Ilenikhena,81,no,no,3,2,99,96,0.005,0.005,0.0,thin
+2044487,Play-off,2,Benfica,Monaco,Kökçü,84,no,no,3,3,102,99,0.005,0.005,0.0,thin
+2044485,Play-off,2,Bayern Munich,Celtic,Davies,90+4,no,no,1,1,112,109,0.095,0.095,0.0,good
+2044482,Play-off,2,Real Madrid,Man City,Mbappé,4,no,no,1,0,5,2,0.155,0.155,0.0,good
+2044480,Play-off,2,PSG,Brest,Barcola,20,no,no,1,0,21,18,0.075,0.075,0.0,thin
+2044482,Play-off,2,Real Madrid,Man City,Mbappé,33,no,no,2,0,34,34,0.2,0.2,0.0,thin
+2044480,Play-off,2,PSG,Brest,Kvaratskhelia,39,no,no,2,0,40,37,0.075,0.075,0.0,thin
+2044483,Play-off,2,PSV,Juventus,Perišić,53,no,no,1,0,71,71,,,,thin
+2044480,Play-off,2,PSG,Brest,Vitinha,59,no,no,3,0,77,74,0.075,0.075,0.0,thin
+2044482,Play-off,2,Real Madrid,Man City,Mbappé,61,no,no,3,0,79,81,0.21,0.205,-0.005,thin
+2044483,Play-off,2,Juventus,PSV,Weah,63,no,no,1,1,81,79,0.01,0.015,0.005,thin
+2044480,Play-off,2,PSG,Brest,Doué,64,no,no,4,0,82,79,0.075,0.075,0.0,thin
+2044480,Play-off,2,PSG,Brest,Mendes,69,no,no,5,0,87,84,0.075,0.075,0.0,thin
+2044483,Play-off,2,PSV,Juventus,Saibari,74,no,no,2,1,92,92,,,,thin
+2044480,Play-off,2,PSG,Brest,Ramos,76,no,no,6,0,94,91,0.075,0.075,0.0,thin
+2044480,Play-off,2,PSG,Brest,Mayulu,86,no,no,7,0,104,101,0.075,0.075,0.0,thin
+2044482,Play-off,2,Man City,Real Madrid,González,90+2,no,no,1,3,110,107,0.005,0.005,0.0,thin
+2044483,Play-off,2,PSV,Juventus,Flamingo,98,no,no,3,1,121,119,,0.005,,thin
+2044817,Round of 16,1,Aston Villa,Club Brugge,Bailey,3,no,no,1,0,4,6,0.03,0.03,0.0,good
+2044817,Round of 16,1,Club Brugge,Aston Villa,De Cuyper,12,no,no,1,1,13,13,,,,no data
+2044817,Round of 16,1,Aston Villa,Club Brugge,Mechele,82,no,yes,2,1,100,101,0.025,0.025,0.0,thin
+2044817,Round of 16,1,Aston Villa,Club Brugge,Asensio,88,yes,no,3,1,106,110,0.025,0.03,0.005,thin
+2044818,Round of 16,1,Real Madrid,Atlético Madrid,Rodrygo,4,no,no,1,0,5,9,0.19,0.225,0.035,good
+2044819,Round of 16,1,Arsenal,PSV,Timber,18,no,no,1,0,19,19,0.09,0.115,0.025,thin
+2044819,Round of 16,1,Arsenal,PSV,Nwaneri,21,no,no,2,0,22,19,0.09,0.115,0.025,thin
+2044822,Round of 16,1,Dortmund,Lille,Adeyemi,22,no,no,1,0,23,22,0.05,0.05,0.0,thin
+2044819,Round of 16,1,Arsenal,PSV,Merino,31,no,no,3,0,32,32,0.115,0.12,0.005,good
+2044818,Round of 16,1,Atlético Madrid,Real Madrid,Alvarez,32,no,no,1,1,33,35,0.035,0.035,0.0,thin
+2044819,Round of 16,1,PSV,Arsenal,Lang,43,yes,no,1,3,44,44,,,,no data
+2044819,Round of 16,1,Arsenal,PSV,Ødegaard,47,no,no,4,1,65,62,0.12,0.12,0.0,thin
+2044819,Round of 16,1,Arsenal,PSV,Trossard,48,no,no,5,1,66,72,0.12,0.145,0.025,thin
+2044818,Round of 16,1,Real Madrid,Atlético Madrid,Brahim,55,no,no,2,1,73,74,0.19,0.21,0.02,thin
+2044822,Round of 16,1,Lille,Dortmund,Haraldsson,68,no,no,1,1,86,83,0.005,0.005,0.0,thin
+2044819,Round of 16,1,Arsenal,PSV,Ødegaard,73,no,no,6,1,91,88,0.14,0.14,0.0,thin
+2044819,Round of 16,1,Arsenal,PSV,Calafiori,85,no,no,7,1,103,100,0.14,0.14,0.0,thin
+2044820,Round of 16,1,Inter,Feyenoord,Thuram,38,no,no,1,0,39,39,,,,thin
+2044820,Round of 16,1,Inter,Feyenoord,L. Martínez,50,no,no,2,0,68,74,,0.08,,good
+2044821,Round of 16,1,Bayern Munich,Leverkusen,Kane,9,no,no,1,0,10,11,0.055,0.07,0.015,thin
+2044821,Round of 16,1,Bayern Munich,Leverkusen,Musiala,54,no,no,2,0,72,69,0.09,0.09,0.0,thin
+2044823,Round of 16,1,Barcelona,Benfica,Raphinha,61,no,no,1,0,79,80,0.185,0.185,0.0,good
+2044821,Round of 16,1,Bayern Munich,Leverkusen,Kane,75,yes,no,3,0,93,91,0.1,0.105,0.005,thin
+2044816,Round of 16,1,Liverpool,PSG,Elliott,87,no,no,1,0,105,111,0.16,0.19,0.03,good
+2044783,Round of 16,2,Barcelona,Benfica,Raphinha,11,no,no,1,0,12,9,0.215,0.215,0.0,thin
+2044783,Round of 16,2,Benfica,Barcelona,Otamendi,13,no,no,1,1,14,14,,,,no data
+2044783,Round of 16,2,Barcelona,Benfica,Yamal,27,no,no,2,1,28,25,0.215,0.215,0.0,thin
+2044783,Round of 16,2,Barcelona,Benfica,Raphinha,42,no,no,3,1,43,40,0.215,0.215,0.0,thin
+2044780,Round of 16,2,Inter,Feyenoord,Thuram,8,no,no,1,0,9,11,0.07,0.075,0.005,thin
+2044776,Round of 16,2,PSG,Liverpool,Dembélé,12,no,no,1,0,13,14,0.045,0.055,0.01,thin
+2044780,Round of 16,2,Feyenoord,Inter,Moder,42,yes,no,1,1,43,43,,,,no data
+2044780,Round of 16,2,Inter,Feyenoord,Çalhanoğlu,51,yes,no,2,1,69,66,0.09,0.09,0.0,thin
+2044781,Round of 16,2,Bayern Munich,Leverkusen,Kane,52,no,no,1,0,70,70,,,,thin
+2044781,Round of 16,2,Bayern Munich,Leverkusen,Davies,71,no,no,2,0,89,89,,,,thin
+2044782,Round of 16,2,Lille,Dortmund,David,5,no,no,1,0,6,3,0.005,0.005,0.0,thin
+2044782,Round of 16,2,Dortmund,Lille,Can,54,yes,no,1,1,72,70,0.005,0.01,0.005,thin
+2044782,Round of 16,2,Dortmund,Lille,Beier,65,no,no,2,1,83,80,0.01,0.01,0.0,good
+2044778,Round of 16,2,Atlético Madrid,Real Madrid,Gallagher,1,no,no,1,0,2,2,0.02,0.045,0.025,thin
+2044779,Round of 16,2,Arsenal,PSV,Zinchenko,6,no,no,1,0,7,4,0.11,0.11,0.0,thin
+2044779,Round of 16,2,PSV,Arsenal,Perišić,18,no,no,1,1,19,19,,,,no data
+2044779,Round of 16,2,Arsenal,PSV,Rice,37,no,no,2,1,38,43,0.11,0.125,0.015,thin
+2044777,Round of 16,2,Aston Villa,Club Brugge,Asensio,50,no,no,1,0,68,73,0.025,0.03,0.005,thin
+2044777,Round of 16,2,Aston Villa,Club Brugge,Maatsen,57,no,no,2,0,75,73,0.025,0.03,0.005,thin
+2044777,Round of 16,2,Aston Villa,Club Brugge,Asensio,61,no,no,3,0,79,76,0.03,0.03,0.0,thin
+2044779,Round of 16,2,PSV,Arsenal,Driouech,70,no,no,2,2,88,88,,,,no data
+2044852,Quarter-final,1,Inter,Bayern Munich,L. Martínez,38,no,no,1,0,39,42,0.07,0.12,0.05,thin
+2044849,Quarter-final,1,Arsenal,Real Madrid,Rice,58,no,no,1,0,76,78,0.105,0.155,0.05,good
+2044849,Quarter-final,1,Arsenal,Real Madrid,Rice,70,no,no,2,0,88,92,0.155,0.215,0.06,thin
+2044849,Quarter-final,1,Arsenal,Real Madrid,Merino,75,no,no,3,0,93,96,0.175,0.225,0.05,good
+2044852,Quarter-final,1,Bayern Munich,Inter,Müller,85,no,no,1,1,103,108,0.07,0.06,-0.01,good
+2044852,Quarter-final,1,Inter,Bayern Munich,Frattesi,88,no,no,2,1,106,103,0.165,0.14,-0.025,thin
+2044851,Quarter-final,1,Barcelona,Dortmund,Raphinha,25,no,no,1,0,26,27,0.3,0.33,0.03,good
+2044848,Quarter-final,1,Aston Villa,PSG,Rogers,35,no,no,1,0,36,37,0.015,0.025,0.01,good
+2044848,Quarter-final,1,PSG,Aston Villa,Doué,39,no,no,1,1,40,41,0.18,0.17,-0.01,good
+2044851,Quarter-final,1,Barcelona,Dortmund,Lewandowski,48,no,no,2,0,66,63,0.36,0.36,0.0,thin
+2044848,Quarter-final,1,PSG,Aston Villa,Kvaratskhelia,49,no,no,2,1,67,65,0.2,0.205,0.005,thin
+2044851,Quarter-final,1,Barcelona,Dortmund,Lewandowski,66,no,no,3,0,84,87,0.365,0.375,0.01,good
+2044851,Quarter-final,1,Barcelona,Dortmund,Yamal,77,no,no,4,0,95,92,0.37,0.375,0.005,good
+2044848,Quarter-final,1,PSG,Aston Villa,Mendes,90+2,no,no,3,1,110,107,0.245,0.245,0.0,thin
+2044854,Quarter-final,2,PSG,Aston Villa,Hakimi,11,no,no,1,0,12,12,,,,thin
+2044853,Quarter-final,2,Dortmund,Barcelona,Guirassy,11,yes,no,1,0,12,17,,0.005,,good
+2044854,Quarter-final,2,PSG,Aston Villa,Mendes,27,no,no,2,0,28,34,,0.25,,thin
+2044854,Quarter-final,2,Aston Villa,PSG,Tielemans,34,no,no,1,2,35,32,0.005,0.005,0.0,thin
+2044853,Quarter-final,2,Dortmund,Barcelona,Guirassy,49,no,no,2,0,67,64,0.005,0.005,0.0,thin
+2044853,Quarter-final,2,Barcelona,Dortmund,Bensebaini,54,no,yes,1,2,72,69,0.345,0.345,0.0,good
+2044854,Quarter-final,2,Aston Villa,PSG,McGinn,55,no,no,2,2,73,70,0.005,0.005,0.0,thin
+2044854,Quarter-final,2,Aston Villa,PSG,Konsa,57,no,no,3,2,75,72,0.005,0.005,0.0,thin
+2044853,Quarter-final,2,Dortmund,Barcelona,Guirassy,76,no,no,3,1,94,91,0.005,0.005,0.0,thin
+2044850,Quarter-final,2,Bayern Munich,Inter,Kane,52,no,no,1,0,70,73,0.075,0.085,0.01,good
+2044850,Quarter-final,2,Inter,Bayern Munich,L. Martínez,58,no,no,1,1,76,78,0.14,0.125,-0.015,good
+2044850,Quarter-final,2,Inter,Bayern Munich,Pavard,61,no,no,2,1,79,78,0.14,0.125,-0.015,good
+2044855,Quarter-final,2,Arsenal,Real Madrid,Saka,65,no,no,1,0,83,86,0.23,0.235,0.005,thin
+2044855,Quarter-final,2,Real Madrid,Arsenal,Vinícius,67,no,no,1,1,85,82,0.01,0.01,0.0,thin
+2044850,Quarter-final,2,Bayern Munich,Inter,Dier,76,no,no,2,2,94,96,0.01,0.06,0.05,good
+2044855,Quarter-final,2,Arsenal,Real Madrid,Martinelli,90+3,no,no,2,1,111,113,0.23,0.23,0.0,thin
+2044857,Semi-final,1,PSG,Arsenal,Dembélé,4,no,no,1,0,5,11,0.31,0.315,0.005,thin
+2044856,Semi-final,1,Inter,Barcelona,Thuram,1,no,no,1,0,2,7,0.125,0.15,0.025,good
+2044856,Semi-final,1,Inter,Barcelona,Dumfries,21,no,no,2,0,22,25,0.22,0.225,0.005,good
+2044856,Semi-final,1,Barcelona,Inter,Yamal,24,no,no,1,2,25,29,0.225,0.295,0.07,good
+2044856,Semi-final,1,Barcelona,Inter,Torres,38,no,no,2,2,39,38,0.3,0.355,0.055,good
+2044856,Semi-final,1,Inter,Barcelona,Dumfries,64,no,no,3,2,82,85,0.12,0.135,0.015,thin
+2044856,Semi-final,1,Barcelona,Inter,Sommer,65,no,yes,3,3,83,80,0.405,0.34,-0.065,good
+2044859,Semi-final,2,Inter,Barcelona,L. Martínez,21,no,no,1,0,22,23,0.245,0.325,0.08,thin
+2044859,Semi-final,2,Inter,Barcelona,Çalhanoğlu,45+1,yes,no,2,0,47,45,0.275,0.365,0.09,thin
+2044859,Semi-final,2,Barcelona,Inter,García,54,no,no,1,2,72,69,0.09,0.125,0.035,good
+2044859,Semi-final,2,Barcelona,Inter,Olmo,60,no,no,2,2,78,80,0.18,0.34,0.16,good
+2044859,Semi-final,2,Barcelona,Inter,Raphinha,87,no,no,3,2,105,108,0.365,0.465,0.1,good
+2044859,Semi-final,2,Inter,Barcelona,Acerbi,90+3,no,no,3,3,111,113,0.065,0.225,0.16,good
+2044859,Semi-final,2,Inter,Barcelona,Frattesi,99,no,no,4,3,122,128,0.185,0.345,0.16,good
+2044858,Semi-final,2,PSG,Arsenal,Fabián,27,no,no,1,0,28,26,0.41,0.45,0.04,good
+2044858,Semi-final,2,PSG,Arsenal,Hakimi,72,no,no,2,0,90,88,0.56,0.58,0.02,good
+2044858,Semi-final,2,Arsenal,PSG,Saka,76,no,no,1,2,94,99,0.015,0.015,0.0,good
+2044466,Final,1,PSG,Inter,Hakimi,12,no,no,1,0,13,13,0.63,0.815,0.185,good
+2044466,Final,1,PSG,Inter,Doué,20,no,no,2,0,21,21,0.8,0.92,0.12,good
+2044466,Final,1,PSG,Inter,Doué,63,no,no,3,0,81,84,0.955,0.99,0.035,good
+2044466,Final,1,PSG,Inter,Kvaratskhelia,73,no,no,4,0,91,92,0.99,0.995,0.005,good
+2044466,Final,1,PSG,Inter,Mayulu,86,no,no,5,0,104,101,0.995,0.995,0.0,good
